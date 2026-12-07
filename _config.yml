@@ -73,7 +73,7 @@ theme_mode: light # [light|dark]
 img_cdn:
 
 # the avatar on sidebar, support local or CORS resources
-avatar: assets/avatars/Sayed_Osama_Ragab.jpg
+avatar: assets/avatars/anime-avatar.jpg
 
 # boolean type, the global switch for TOC in posts.
 toc: true
