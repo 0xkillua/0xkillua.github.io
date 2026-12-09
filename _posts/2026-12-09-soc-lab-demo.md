@@ -1,6 +1,6 @@
 ---
 title: SOC Lab Demo — Home Lab Walkthrough
-date: 2026-12-09 22:15:00 +0200
+date: 2026-12-09 12:00:00 +0200
 categories: [SOC, Home Lab]
 tags: [splunk, zeek, modsecurity, misp, siem, detection]
 ---
