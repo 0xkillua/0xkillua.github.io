@@ -6,7 +6,14 @@ mermaid: true
 toc: true
 ---
 
-<style>.rtl-ar pre,.rtl-ar code,.rtl-ar div.highlight,.rtl-ar .code-header,.rtl-ar .rouge-table{direction:ltr!important;text-align:left!important}.rtl-ar table:not(.rouge-table){direction:rtl}</style>
+<style>
+article,.content,.post-content{direction:rtl!important;text-align:right!important}
+article h1,article h2,article h3,article h4,article p,article li,article blockquote{direction:rtl!important;text-align:right!important}
+article ul,article ol{padding-right:1.5rem!important;padding-left:0!important}
+.rtl-ar pre,.rtl-ar code,.rtl-ar div.highlight,.rtl-ar .code-header,.rtl-ar .rouge-table,article pre,article code,article div.highlight,article .code-header,article .rouge-table{direction:ltr!important;text-align:left!important}
+article table:not(.rouge-table){direction:rtl!important;text-align:right!important}
+article table:not(.rouge-table) th,article table:not(.rouge-table) td{text-align:right!important}
+</style>
 
 <div class="rtl-ar" dir="rtl" markdown="1">
 
