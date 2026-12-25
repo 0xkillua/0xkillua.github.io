@@ -13,6 +13,8 @@ article ul,article ol{padding-right:1.5rem!important;padding-left:0!important}
 .rtl-ar pre,.rtl-ar code,.rtl-ar div.highlight,.rtl-ar .code-header,.rtl-ar .rouge-table,article pre,article code,article div.highlight,article .code-header,article .rouge-table{direction:ltr!important;text-align:left!important}
 article table:not(.rouge-table){direction:rtl!important;text-align:right!important}
 article table:not(.rouge-table) th,article table:not(.rouge-table) td{text-align:right!important}
+main h1,#main-wrapper h1,.dynamic-title{direction:rtl!important;text-align:right!important}
+article blockquote{border-left:none!important;border-right:.2rem solid var(--blockquote-border-color,#ccc)!important}
 </style>
 
 <div class="rtl-ar" dir="rtl" markdown="1">
