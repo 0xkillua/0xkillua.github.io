@@ -6,7 +6,7 @@ mermaid: true
 toc: true
 ---
 
-<style>.rtl-ar pre,.rtl-ar code{direction:ltr;text-align:left}.rtl-ar table{direction:rtl}</style>
+<style>.rtl-ar pre,.rtl-ar code,.rtl-ar div.highlight,.rtl-ar .code-header,.rtl-ar .rouge-table{direction:ltr!important;text-align:left!important}.rtl-ar table:not(.rouge-table){direction:rtl}</style>
 
 <div class="rtl-ar" dir="rtl" markdown="1">
 
