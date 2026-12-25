@@ -6,6 +6,10 @@ mermaid: true
 toc: true
 ---
 
+<style>.rtl-ar pre,.rtl-ar code{direction:ltr;text-align:left}.rtl-ar table{direction:rtl}</style>
+
+<div class="rtl-ar" dir="rtl" markdown="1">
+
 
 [🌐 English version](/splunk-enterprise-admin/)
 
@@ -45,3 +49,5 @@ toc: true
 
 - الشرح والأمثلة والأسئلة مكتوبة خصيصًا للنوت بوك دي، ومبنية على مفاهيم التوثيق الرسمي لـ Splunk، والمصادر الرسمية مربوطة تحت كل فصل.
 - شهادة **Splunk Core Certified Power User** متطلب سابق قبل حجز امتحان الـ Administrator.
+
+</div>

@@ -6,6 +6,10 @@ mermaid: true
 toc: true
 ---
 
+<style>.rtl-ar pre,.rtl-ar code{direction:ltr;text-align:left}.rtl-ar table{direction:rtl}</style>
+
+<div class="rtl-ar" dir="rtl" markdown="1">
+
 
 ## الـ Indexes والـ Buckets والـ Retention
 
@@ -226,3 +230,5 @@ splunk restart
 ---
 
 [⬅ 3. Splunk Configuration Files](/splunk-enterprise-admin/chapters-ar/03-configuration-files/) · [⬆ الفهرس](/splunk-enterprise-admin/ar/) · [5. Splunk User Management ➡](/splunk-enterprise-admin/chapters-ar/05-user-management/) · [🌐 English version](/splunk-enterprise-admin/chapters/04-indexes/)
+
+</div>

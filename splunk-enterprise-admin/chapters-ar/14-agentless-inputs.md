@@ -6,6 +6,10 @@ mermaid: true
 toc: true
 ---
 
+<style>.rtl-ar pre,.rtl-ar code{direction:ltr;text-align:left}.rtl-ar table{direction:rtl}</style>
+
+<div class="rtl-ar" dir="rtl" markdown="1">
+
 
 ## المدخلات بدون Agent: WMI وHEC
 
@@ -203,3 +207,5 @@ renderXml = true بيخلي الحقول منظمة وسهلة الاستخرا�
 ---
 
 [⬅ 13. Network and Scripted Inputs](/splunk-enterprise-admin/chapters-ar/13-network-scripted-inputs/) · [⬆ الفهرس](/splunk-enterprise-admin/ar/) · [15. Fine Tuning Inputs ➡](/splunk-enterprise-admin/chapters-ar/15-fine-tuning-inputs/) · [🌐 English version](/splunk-enterprise-admin/chapters/14-agentless-inputs/)
+
+</div>

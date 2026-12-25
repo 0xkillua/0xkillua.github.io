@@ -6,6 +6,10 @@ mermaid: true
 toc: true
 ---
 
+<style>.rtl-ar pre,.rtl-ar code{direction:ltr;text-align:left}.rtl-ar table{direction:rtl}</style>
+
+<div class="rtl-ar" dir="rtl" markdown="1">
+
 
 ## إعداد الـ Forwarders والـ outputs.conf
 
@@ -211,3 +215,5 @@ _TCP_ROUTING بيودي الـ input ده لمجموعة وجهة محددة ب�
 ---
 
 [⬅ 9. Getting Data In – Staging](/splunk-enterprise-admin/chapters-ar/09-getting-data-in-staging/) · [⬆ الفهرس](/splunk-enterprise-admin/ar/) · [11. Forwarder Management ➡](/splunk-enterprise-admin/chapters-ar/11-forwarder-management/) · [🌐 English version](/splunk-enterprise-admin/chapters/10-configuring-forwarders/)
+
+</div>

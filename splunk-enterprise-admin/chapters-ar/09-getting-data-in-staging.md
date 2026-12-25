@@ -6,6 +6,10 @@ mermaid: true
 toc: true
 ---
 
+<style>.rtl-ar pre,.rtl-ar code{direction:ltr;text-align:left}.rtl-ar table{direction:rtl}</style>
+
+<div class="rtl-ar" dir="rtl" markdown="1">
+
 
 ## مراحل معالجة البيانات الثلاثة
 
@@ -198,3 +202,5 @@ SEDCMD-mask = s/password=\S+/password=***/g
 ---
 
 [⬅ 8. Distributed Search](/splunk-enterprise-admin/chapters-ar/08-distributed-search/) · [⬆ الفهرس](/splunk-enterprise-admin/ar/) · [10. Configuring Forwarders ➡](/splunk-enterprise-admin/chapters-ar/10-configuring-forwarders/) · [🌐 English version](/splunk-enterprise-admin/chapters/09-getting-data-in-staging/)
+
+</div>

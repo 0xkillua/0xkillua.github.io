@@ -6,6 +6,10 @@ mermaid: true
 toc: true
 ---
 
+<style>.rtl-ar pre,.rtl-ar code{direction:ltr;text-align:left}.rtl-ar table{direction:rtl}</style>
+
+<div class="rtl-ar" dir="rtl" markdown="1">
+
 
 ## إدخال البيانات وأنواع الـ Forwarders
 
@@ -207,3 +211,5 @@ index=_internal source=*metrics.log group=tcpout_connections
 ---
 
 [⬅ 6. Splunk Authentication Management](/splunk-enterprise-admin/chapters-ar/06-authentication-management/) · [⬆ الفهرس](/splunk-enterprise-admin/ar/) · [8. Distributed Search ➡](/splunk-enterprise-admin/chapters-ar/08-distributed-search/) · [🌐 English version](/splunk-enterprise-admin/chapters/07-getting-data-in/)
+
+</div>

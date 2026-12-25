@@ -6,6 +6,10 @@ mermaid: true
 toc: true
 ---
 
+<style>.rtl-ar pre,.rtl-ar code{direction:ltr;text-align:left}.rtl-ar table{direction:rtl}</style>
+
+<div class="rtl-ar" dir="rtl" markdown="1">
+
 
 ## ضبط أداء المدخلات والـ Queues
 
@@ -201,3 +205,5 @@ index=_internal source=*metrics.log group=queue
 ---
 
 [⬅ 14. Agentless Inputs](/splunk-enterprise-admin/chapters-ar/14-agentless-inputs/) · [⬆ الفهرس](/splunk-enterprise-admin/ar/) · [16. Parsing Phase and Data ➡](/splunk-enterprise-admin/chapters-ar/16-parsing-phase/) · [🌐 English version](/splunk-enterprise-admin/chapters/15-fine-tuning-inputs/)
+
+</div>

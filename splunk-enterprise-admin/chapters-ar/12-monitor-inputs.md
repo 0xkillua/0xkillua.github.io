@@ -6,6 +6,10 @@ mermaid: true
 toc: true
 ---
 
+<style>.rtl-ar pre,.rtl-ar code{direction:ltr;text-align:left}.rtl-ar table{direction:rtl}</style>
+
+<div class="rtl-ar" dir="rtl" markdown="1">
+
 
 ## مراقبة الملفات والمجلدات
 
@@ -211,3 +215,5 @@ TZ = UTC
 ---
 
 [⬅ 11. Forwarder Management](/splunk-enterprise-admin/chapters-ar/11-forwarder-management/) · [⬆ الفهرس](/splunk-enterprise-admin/ar/) · [13. Network and Scripted Inputs ➡](/splunk-enterprise-admin/chapters-ar/13-network-scripted-inputs/) · [🌐 English version](/splunk-enterprise-admin/chapters/12-monitor-inputs/)
+
+</div>

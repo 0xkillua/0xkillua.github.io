@@ -6,6 +6,10 @@ mermaid: true
 toc: true
 ---
 
+<style>.rtl-ar pre,.rtl-ar code{direction:ltr;text-align:left}.rtl-ar table{direction:rtl}</style>
+
+<div class="rtl-ar" dir="rtl" markdown="1">
+
 
 ## البحث الموزع وSearch Head Clustering
 
@@ -208,3 +212,5 @@ RF بيحمي البيانات من الضياع، وSF بيحمي البحث م
 ---
 
 [⬅ 7. Getting Data In](/splunk-enterprise-admin/chapters-ar/07-getting-data-in/) · [⬆ الفهرس](/splunk-enterprise-admin/ar/) · [9. Getting Data In – Staging ➡](/splunk-enterprise-admin/chapters-ar/09-getting-data-in-staging/) · [🌐 English version](/splunk-enterprise-admin/chapters/08-distributed-search/)
+
+</div>

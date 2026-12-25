@@ -6,6 +6,10 @@ mermaid: true
 toc: true
 ---
 
+<style>.rtl-ar pre,.rtl-ar code{direction:ltr;text-align:left}.rtl-ar table{direction:rtl}</style>
+
+<div class="rtl-ar" dir="rtl" markdown="1">
+
 
 ## المصادقة: LDAP وSAML وMFA
 
@@ -212,3 +216,5 @@ curl -k -H "Authorization: Bearer <token>" \
 ---
 
 [⬅ 5. Splunk User Management](/splunk-enterprise-admin/chapters-ar/05-user-management/) · [⬆ الفهرس](/splunk-enterprise-admin/ar/) · [7. Getting Data In ➡](/splunk-enterprise-admin/chapters-ar/07-getting-data-in/) · [🌐 English version](/splunk-enterprise-admin/chapters/06-authentication-management/)
+
+</div>

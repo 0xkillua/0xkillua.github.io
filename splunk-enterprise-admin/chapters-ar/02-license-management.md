@@ -6,6 +6,10 @@ mermaid: true
 toc: true
 ---
 
+<style>.rtl-ar pre,.rtl-ar code{direction:ltr;text-align:left}.rtl-ar table{direction:rtl}</style>
+
+<div class="rtl-ar" dir="rtl" markdown="1">
+
 
 ## إدارة التراخيص وحجم البيانات
 
@@ -209,3 +213,5 @@ idx هو الـ index وb الحجم بالبايت. قارن المجموع ب�
 ---
 
 [⬅ 1. Splunk Admin Basics](/splunk-enterprise-admin/chapters-ar/01-admin-basics/) · [⬆ الفهرس](/splunk-enterprise-admin/ar/) · [3. Splunk Configuration Files ➡](/splunk-enterprise-admin/chapters-ar/03-configuration-files/) · [🌐 English version](/splunk-enterprise-admin/chapters/02-license-management/)
+
+</div>

@@ -6,6 +6,10 @@ mermaid: true
 toc: true
 ---
 
+<style>.rtl-ar pre,.rtl-ar code{direction:ltr;text-align:left}.rtl-ar table{direction:rtl}</style>
+
+<div class="rtl-ar" dir="rtl" markdown="1">
+
 
 ## تعديل البيانات الخام: Masking وFiltering وRouting
 
@@ -221,3 +225,5 @@ SOURCE_KEY بيخلي المطابقة على الـ metadata مش على نص �
 ---
 
 [⬅ 16. Parsing Phase and Data](/splunk-enterprise-admin/chapters-ar/16-parsing-phase/) · [⬆ الفهرس](/splunk-enterprise-admin/ar/) · [🌐 English version](/splunk-enterprise-admin/chapters/17-manipulating-raw-data/)
+
+</div>

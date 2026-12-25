@@ -6,6 +6,10 @@ mermaid: true
 toc: true
 ---
 
+<style>.rtl-ar pre,.rtl-ar code{direction:ltr;text-align:left}.rtl-ar table{direction:rtl}</style>
+
+<div class="rtl-ar" dir="rtl" markdown="1">
+
 
 ## ملفات الإعدادات والأسبقية (Precedence)
 
@@ -222,3 +226,5 @@ index = web_errors
 ---
 
 [⬅ 2. License Management](/splunk-enterprise-admin/chapters-ar/02-license-management/) · [⬆ الفهرس](/splunk-enterprise-admin/ar/) · [4. Splunk Indexes ➡](/splunk-enterprise-admin/chapters-ar/04-indexes/) · [🌐 English version](/splunk-enterprise-admin/chapters/03-configuration-files/)
+
+</div>

@@ -6,6 +6,10 @@ mermaid: true
 toc: true
 ---
 
+<style>.rtl-ar pre,.rtl-ar code{direction:ltr;text-align:left}.rtl-ar table{direction:rtl}</style>
+
+<div class="rtl-ar" dir="rtl" markdown="1">
+
 
 ## إدارة الـ Forwarders بالـ Deployment Server
 
@@ -213,3 +217,5 @@ index=_internal source=*splunkd.log component=DeploymentClient
 ---
 
 [⬅ 10. Configuring Forwarders](/splunk-enterprise-admin/chapters-ar/10-configuring-forwarders/) · [⬆ الفهرس](/splunk-enterprise-admin/ar/) · [12. Monitor Inputs ➡](/splunk-enterprise-admin/chapters-ar/12-monitor-inputs/) · [🌐 English version](/splunk-enterprise-admin/chapters/11-forwarder-management/)
+
+</div>

@@ -6,6 +6,10 @@ mermaid: true
 toc: true
 ---
 
+<style>.rtl-ar pre,.rtl-ar code{direction:ltr;text-align:left}.rtl-ar table{direction:rtl}</style>
+
+<div class="rtl-ar" dir="rtl" markdown="1">
+
 
 ## مرحلة الـ Parsing: تقطيع الأحداث والوقت
 
@@ -216,3 +220,5 @@ MAX_TIMESTAMP_LOOKAHEAD = 10
 ---
 
 [⬅ 15. Fine Tuning Inputs](/splunk-enterprise-admin/chapters-ar/15-fine-tuning-inputs/) · [⬆ الفهرس](/splunk-enterprise-admin/ar/) · [17. Manipulating Raw Data ➡](/splunk-enterprise-admin/chapters-ar/17-manipulating-raw-data/) · [🌐 English version](/splunk-enterprise-admin/chapters/16-parsing-phase/)
+
+</div>

@@ -6,6 +6,10 @@ mermaid: true
 toc: true
 ---
 
+<style>.rtl-ar pre,.rtl-ar code{direction:ltr;text-align:left}.rtl-ar table{direction:rtl}</style>
+
+<div class="rtl-ar" dir="rtl" markdown="1">
+
 
 ## مدخلات الشبكة والسكربتات
 
@@ -213,3 +217,5 @@ sourcetype = health_check
 ---
 
 [⬅ 12. Monitor Inputs](/splunk-enterprise-admin/chapters-ar/12-monitor-inputs/) · [⬆ الفهرس](/splunk-enterprise-admin/ar/) · [14. Agentless Inputs ➡](/splunk-enterprise-admin/chapters-ar/14-agentless-inputs/) · [🌐 English version](/splunk-enterprise-admin/chapters/13-network-scripted-inputs/)
+
+</div>

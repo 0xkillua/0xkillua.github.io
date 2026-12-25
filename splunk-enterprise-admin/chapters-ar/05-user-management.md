@@ -6,6 +6,10 @@ mermaid: true
 toc: true
 ---
 
+<style>.rtl-ar pre,.rtl-ar code{direction:ltr;text-align:left}.rtl-ar table{direction:rtl}</style>
+
+<div class="rtl-ar" dir="rtl" markdown="1">
+
 
 ## المستخدمين والـ Roles والصلاحيات
 
@@ -206,3 +210,5 @@ srchJobsQuota يعني 5 وظائف بحث متزامنة كحد أقصى، وsr
 ---
 
 [⬅ 4. Splunk Indexes](/splunk-enterprise-admin/chapters-ar/04-indexes/) · [⬆ الفهرس](/splunk-enterprise-admin/ar/) · [6. Splunk Authentication Management ➡](/splunk-enterprise-admin/chapters-ar/06-authentication-management/) · [🌐 English version](/splunk-enterprise-admin/chapters/05-user-management/)
+
+</div>
