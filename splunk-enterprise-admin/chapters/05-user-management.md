@@ -204,3 +204,7 @@ srchJobsQuota means at most 5 concurrent search jobs, srchDiskQuota is search-re
 ---
 
 [⬅ 4. Splunk Indexes](/splunk-enterprise-admin/chapters/04-indexes/) · [⬆ Table of contents](/splunk-enterprise-admin/) · [6. Splunk Authentication Management ➡](/splunk-enterprise-admin/chapters/06-authentication-management/) · [🌐 النسخة العربية](/splunk-enterprise-admin/chapters-ar/05-user-management/)
+
+<!-- chapter-nav -->
+<hr>
+<div style="display:flex;gap:1rem;flex-wrap:wrap;margin:1.5rem 0" dir="ltr"><a href="/splunk-enterprise-admin/chapters/04-indexes/" style="flex:1;text-align:left;padding:.8rem 1rem;border:1px solid var(--btn-border-color,#888);border-radius:.6rem;text-decoration:none"><small>← Previous chapter</small><br><strong>4. Splunk Indexes</strong></a><a href="/splunk-enterprise-admin/chapters/06-authentication-management/" style="flex:1;text-align:right;padding:.8rem 1rem;border:1px solid var(--btn-border-color,#888);border-radius:.6rem;text-decoration:none"><small>Next chapter →</small><br><strong>6. Splunk Authentication Management</strong></a></div>

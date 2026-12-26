@@ -196,3 +196,7 @@ This is the most dangerous security scenario: you think you are masking password
 ---
 
 [⬅ 8. Distributed Search](/splunk-enterprise-admin/chapters/08-distributed-search/) · [⬆ Table of contents](/splunk-enterprise-admin/) · [10. Configuring Forwarders ➡](/splunk-enterprise-admin/chapters/10-configuring-forwarders/) · [🌐 النسخة العربية](/splunk-enterprise-admin/chapters-ar/09-getting-data-in-staging/)
+
+<!-- chapter-nav -->
+<hr>
+<div style="display:flex;gap:1rem;flex-wrap:wrap;margin:1.5rem 0" dir="ltr"><a href="/splunk-enterprise-admin/chapters/08-distributed-search/" style="flex:1;text-align:left;padding:.8rem 1rem;border:1px solid var(--btn-border-color,#888);border-radius:.6rem;text-decoration:none"><small>← Previous chapter</small><br><strong>8. Distributed Search</strong></a><a href="/splunk-enterprise-admin/chapters/10-configuring-forwarders/" style="flex:1;text-align:right;padding:.8rem 1rem;border:1px solid var(--btn-border-color,#888);border-radius:.6rem;text-decoration:none"><small>Next chapter →</small><br><strong>10. Configuring Forwarders</strong></a></div>

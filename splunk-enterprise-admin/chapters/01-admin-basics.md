@@ -228,3 +228,7 @@ user-seed runs once at first startup and has no effect afterwards. Running as th
 ---
 
 [⬆ Table of contents](/splunk-enterprise-admin/) · [2. License Management ➡](/splunk-enterprise-admin/chapters/02-license-management/) · [🌐 النسخة العربية](/splunk-enterprise-admin/chapters-ar/01-admin-basics/)
+
+<!-- chapter-nav -->
+<hr>
+<div style="display:flex;gap:1rem;flex-wrap:wrap;margin:1.5rem 0" dir="ltr"><span style="flex:1"></span><a href="/splunk-enterprise-admin/chapters/02-license-management/" style="flex:1;text-align:right;padding:.8rem 1rem;border:1px solid var(--btn-border-color,#888);border-radius:.6rem;text-decoration:none"><small>Next chapter →</small><br><strong>2. License Management</strong></a></div>

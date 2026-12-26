@@ -222,3 +222,7 @@ index=_internal source=*metrics.log group=tcpout_connections
 [⬅ 6. Splunk Authentication Management](/splunk-enterprise-admin/chapters-ar/06-authentication-management/) · [⬆ الفهرس](/splunk-enterprise-admin/ar/) · [8. Distributed Search ➡](/splunk-enterprise-admin/chapters-ar/08-distributed-search/) · [🌐 English version](/splunk-enterprise-admin/chapters/07-getting-data-in/)
 
 </div>
+
+<!-- chapter-nav -->
+<hr>
+<div style="display:flex;gap:1rem;flex-wrap:wrap;margin:1.5rem 0" dir="rtl"><a href="/splunk-enterprise-admin/chapters-ar/08-distributed-search/" style="flex:1;text-align:right;padding:.8rem 1rem;border:1px solid var(--btn-border-color,#888);border-radius:.6rem;text-decoration:none"><small>الفصل التالي ←</small><br><strong>8. Distributed Search</strong></a><a href="/splunk-enterprise-admin/chapters-ar/06-authentication-management/" style="flex:1;text-align:left;padding:.8rem 1rem;border:1px solid var(--btn-border-color,#888);border-radius:.6rem;text-decoration:none"><small>→ الفصل السابق</small><br><strong>6. Splunk Authentication Management</strong></a></div>

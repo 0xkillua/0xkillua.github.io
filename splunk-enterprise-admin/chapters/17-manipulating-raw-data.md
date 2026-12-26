@@ -219,3 +219,7 @@ SOURCE_KEY makes matching run on metadata instead of event text — faster and m
 ---
 
 [⬅ 16. Parsing Phase and Data](/splunk-enterprise-admin/chapters/16-parsing-phase/) · [⬆ Table of contents](/splunk-enterprise-admin/) · [🌐 النسخة العربية](/splunk-enterprise-admin/chapters-ar/17-manipulating-raw-data/)
+
+<!-- chapter-nav -->
+<hr>
+<div style="display:flex;gap:1rem;flex-wrap:wrap;margin:1.5rem 0" dir="ltr"><a href="/splunk-enterprise-admin/chapters/16-parsing-phase/" style="flex:1;text-align:left;padding:.8rem 1rem;border:1px solid var(--btn-border-color,#888);border-radius:.6rem;text-decoration:none"><small>← Previous chapter</small><br><strong>16. Parsing Phase and Data</strong></a><span style="flex:1"></span></div>

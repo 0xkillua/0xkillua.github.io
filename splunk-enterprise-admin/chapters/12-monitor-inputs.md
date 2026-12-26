@@ -209,3 +209,7 @@ A source-based stanza lets you treat different files from the same monitor diffe
 ---
 
 [⬅ 11. Forwarder Management](/splunk-enterprise-admin/chapters/11-forwarder-management/) · [⬆ Table of contents](/splunk-enterprise-admin/) · [13. Network and Scripted Inputs ➡](/splunk-enterprise-admin/chapters/13-network-scripted-inputs/) · [🌐 النسخة العربية](/splunk-enterprise-admin/chapters-ar/12-monitor-inputs/)
+
+<!-- chapter-nav -->
+<hr>
+<div style="display:flex;gap:1rem;flex-wrap:wrap;margin:1.5rem 0" dir="ltr"><a href="/splunk-enterprise-admin/chapters/11-forwarder-management/" style="flex:1;text-align:left;padding:.8rem 1rem;border:1px solid var(--btn-border-color,#888);border-radius:.6rem;text-decoration:none"><small>← Previous chapter</small><br><strong>11. Forwarder Management</strong></a><a href="/splunk-enterprise-admin/chapters/13-network-scripted-inputs/" style="flex:1;text-align:right;padding:.8rem 1rem;border:1px solid var(--btn-border-color,#888);border-radius:.6rem;text-decoration:none"><small>Next chapter →</small><br><strong>13. Network and Scripted Inputs</strong></a></div>

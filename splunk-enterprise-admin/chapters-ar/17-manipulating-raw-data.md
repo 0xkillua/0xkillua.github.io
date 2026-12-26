@@ -236,3 +236,7 @@ SOURCE_KEY بيخلي المطابقة على الـ metadata مش على نص �
 [⬅ 16. Parsing Phase and Data](/splunk-enterprise-admin/chapters-ar/16-parsing-phase/) · [⬆ الفهرس](/splunk-enterprise-admin/ar/) · [🌐 English version](/splunk-enterprise-admin/chapters/17-manipulating-raw-data/)
 
 </div>
+
+<!-- chapter-nav -->
+<hr>
+<div style="display:flex;gap:1rem;flex-wrap:wrap;margin:1.5rem 0" dir="rtl"><span style="flex:1"></span><a href="/splunk-enterprise-admin/chapters-ar/16-parsing-phase/" style="flex:1;text-align:left;padding:.8rem 1rem;border:1px solid var(--btn-border-color,#888);border-radius:.6rem;text-decoration:none"><small>→ الفصل السابق</small><br><strong>16. Parsing Phase and Data</strong></a></div>

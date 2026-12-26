@@ -207,3 +207,7 @@ Exceeding on one day is not a disaster; accumulating warnings is. That is why mo
 ---
 
 [⬅ 1. Splunk Admin Basics](/splunk-enterprise-admin/chapters/01-admin-basics/) · [⬆ Table of contents](/splunk-enterprise-admin/) · [3. Splunk Configuration Files ➡](/splunk-enterprise-admin/chapters/03-configuration-files/) · [🌐 النسخة العربية](/splunk-enterprise-admin/chapters-ar/02-license-management/)
+
+<!-- chapter-nav -->
+<hr>
+<div style="display:flex;gap:1rem;flex-wrap:wrap;margin:1.5rem 0" dir="ltr"><a href="/splunk-enterprise-admin/chapters/01-admin-basics/" style="flex:1;text-align:left;padding:.8rem 1rem;border:1px solid var(--btn-border-color,#888);border-radius:.6rem;text-decoration:none"><small>← Previous chapter</small><br><strong>1. Splunk Admin Basics</strong></a><a href="/splunk-enterprise-admin/chapters/03-configuration-files/" style="flex:1;text-align:right;padding:.8rem 1rem;border:1px solid var(--btn-border-color,#888);border-radius:.6rem;text-decoration:none"><small>Next chapter →</small><br><strong>3. Splunk Configuration Files</strong></a></div>

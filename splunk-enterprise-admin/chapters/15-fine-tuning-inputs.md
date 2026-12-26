@@ -199,3 +199,7 @@ Fill percentage matters more than the raw number. A queue regularly touching 100
 ---
 
 [⬅ 14. Agentless Inputs](/splunk-enterprise-admin/chapters/14-agentless-inputs/) · [⬆ Table of contents](/splunk-enterprise-admin/) · [16. Parsing Phase and Data ➡](/splunk-enterprise-admin/chapters/16-parsing-phase/) · [🌐 النسخة العربية](/splunk-enterprise-admin/chapters-ar/15-fine-tuning-inputs/)
+
+<!-- chapter-nav -->
+<hr>
+<div style="display:flex;gap:1rem;flex-wrap:wrap;margin:1.5rem 0" dir="ltr"><a href="/splunk-enterprise-admin/chapters/14-agentless-inputs/" style="flex:1;text-align:left;padding:.8rem 1rem;border:1px solid var(--btn-border-color,#888);border-radius:.6rem;text-decoration:none"><small>← Previous chapter</small><br><strong>14. Agentless Inputs</strong></a><a href="/splunk-enterprise-admin/chapters/16-parsing-phase/" style="flex:1;text-align:right;padding:.8rem 1rem;border:1px solid var(--btn-border-color,#888);border-radius:.6rem;text-decoration:none"><small>Next chapter →</small><br><strong>16. Parsing Phase and Data</strong></a></div>

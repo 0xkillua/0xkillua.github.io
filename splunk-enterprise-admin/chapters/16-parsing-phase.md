@@ -214,3 +214,7 @@ MAX_TIMESTAMP_LOOKAHEAD = 10
 ---
 
 [⬅ 15. Fine Tuning Inputs](/splunk-enterprise-admin/chapters/15-fine-tuning-inputs/) · [⬆ Table of contents](/splunk-enterprise-admin/) · [17. Manipulating Raw Data ➡](/splunk-enterprise-admin/chapters/17-manipulating-raw-data/) · [🌐 النسخة العربية](/splunk-enterprise-admin/chapters-ar/16-parsing-phase/)
+
+<!-- chapter-nav -->
+<hr>
+<div style="display:flex;gap:1rem;flex-wrap:wrap;margin:1.5rem 0" dir="ltr"><a href="/splunk-enterprise-admin/chapters/15-fine-tuning-inputs/" style="flex:1;text-align:left;padding:.8rem 1rem;border:1px solid var(--btn-border-color,#888);border-radius:.6rem;text-decoration:none"><small>← Previous chapter</small><br><strong>15. Fine Tuning Inputs</strong></a><a href="/splunk-enterprise-admin/chapters/17-manipulating-raw-data/" style="flex:1;text-align:right;padding:.8rem 1rem;border:1px solid var(--btn-border-color,#888);border-radius:.6rem;text-decoration:none"><small>Next chapter →</small><br><strong>17. Manipulating Raw Data</strong></a></div>

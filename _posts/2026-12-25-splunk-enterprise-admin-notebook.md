@@ -3,7 +3,11 @@ title: Splunk Enterprise Admin — Study Notebook
 date: 2026-12-25 21:35:00 +0200
 categories: [Splunk, Certification]
 tags: [splunk, splunk-admin, certification, siem, study-notes]
+description: "Now live on this site — all 17 chapters of the Splunk Enterprise Admin study notebook, readable in English and Arabic."
 ---
+
+> **🚀 Now live on this site:** all 17 chapters are published and readable right here, in [English](https://0xkillua.github.io/splunk-enterprise-admin/) and [Arabic](https://0xkillua.github.io/splunk-enterprise-admin/ar/) — no need to open GitHub.
+{: .prompt-tip }
 
 A complete study notebook for the **Splunk Enterprise Certified Administrator** certification, written while preparing for the exam and building a home lab. It covers all 17 exam blueprint topics with detailed explanations, diagrams, worked examples, a hands-on lab per chapter, practice questions with explained answers, and exam traps.
 

@@ -211,3 +211,7 @@ Each JSON line becomes an event, and fields are extracted automatically. Design 
 ---
 
 [⬅ 12. Monitor Inputs](/splunk-enterprise-admin/chapters/12-monitor-inputs/) · [⬆ Table of contents](/splunk-enterprise-admin/) · [14. Agentless Inputs ➡](/splunk-enterprise-admin/chapters/14-agentless-inputs/) · [🌐 النسخة العربية](/splunk-enterprise-admin/chapters-ar/13-network-scripted-inputs/)
+
+<!-- chapter-nav -->
+<hr>
+<div style="display:flex;gap:1rem;flex-wrap:wrap;margin:1.5rem 0" dir="ltr"><a href="/splunk-enterprise-admin/chapters/12-monitor-inputs/" style="flex:1;text-align:left;padding:.8rem 1rem;border:1px solid var(--btn-border-color,#888);border-radius:.6rem;text-decoration:none"><small>← Previous chapter</small><br><strong>12. Monitor Inputs</strong></a><a href="/splunk-enterprise-admin/chapters/14-agentless-inputs/" style="flex:1;text-align:right;padding:.8rem 1rem;border:1px solid var(--btn-border-color,#888);border-radius:.6rem;text-decoration:none"><small>Next chapter →</small><br><strong>14. Agentless Inputs</strong></a></div>

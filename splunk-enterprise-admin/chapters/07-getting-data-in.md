@@ -205,3 +205,7 @@ One search separates three problems: no connection, a connection to the wrong de
 ---
 
 [⬅ 6. Splunk Authentication Management](/splunk-enterprise-admin/chapters/06-authentication-management/) · [⬆ Table of contents](/splunk-enterprise-admin/) · [8. Distributed Search ➡](/splunk-enterprise-admin/chapters/08-distributed-search/) · [🌐 النسخة العربية](/splunk-enterprise-admin/chapters-ar/07-getting-data-in/)
+
+<!-- chapter-nav -->
+<hr>
+<div style="display:flex;gap:1rem;flex-wrap:wrap;margin:1.5rem 0" dir="ltr"><a href="/splunk-enterprise-admin/chapters/06-authentication-management/" style="flex:1;text-align:left;padding:.8rem 1rem;border:1px solid var(--btn-border-color,#888);border-radius:.6rem;text-decoration:none"><small>← Previous chapter</small><br><strong>6. Splunk Authentication Management</strong></a><a href="/splunk-enterprise-admin/chapters/08-distributed-search/" style="flex:1;text-align:right;padding:.8rem 1rem;border:1px solid var(--btn-border-color,#888);border-radius:.6rem;text-decoration:none"><small>Next chapter →</small><br><strong>8. Distributed Search</strong></a></div>

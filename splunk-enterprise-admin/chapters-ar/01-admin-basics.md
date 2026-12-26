@@ -245,3 +245,7 @@ splunk start
 [⬆ الفهرس](/splunk-enterprise-admin/ar/) · [2. License Management ➡](/splunk-enterprise-admin/chapters-ar/02-license-management/) · [🌐 English version](/splunk-enterprise-admin/chapters/01-admin-basics/)
 
 </div>
+
+<!-- chapter-nav -->
+<hr>
+<div style="display:flex;gap:1rem;flex-wrap:wrap;margin:1.5rem 0" dir="rtl"><a href="/splunk-enterprise-admin/chapters-ar/02-license-management/" style="flex:1;text-align:right;padding:.8rem 1rem;border:1px solid var(--btn-border-color,#888);border-radius:.6rem;text-decoration:none"><small>الفصل التالي ←</small><br><strong>2. License Management</strong></a><span style="flex:1"></span></div>

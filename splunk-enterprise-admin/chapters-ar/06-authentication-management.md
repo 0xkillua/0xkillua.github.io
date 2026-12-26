@@ -227,3 +227,7 @@ curl -k -H "Authorization: Bearer <token>" \
 [⬅ 5. Splunk User Management](/splunk-enterprise-admin/chapters-ar/05-user-management/) · [⬆ الفهرس](/splunk-enterprise-admin/ar/) · [7. Getting Data In ➡](/splunk-enterprise-admin/chapters-ar/07-getting-data-in/) · [🌐 English version](/splunk-enterprise-admin/chapters/06-authentication-management/)
 
 </div>
+
+<!-- chapter-nav -->
+<hr>
+<div style="display:flex;gap:1rem;flex-wrap:wrap;margin:1.5rem 0" dir="rtl"><a href="/splunk-enterprise-admin/chapters-ar/07-getting-data-in/" style="flex:1;text-align:right;padding:.8rem 1rem;border:1px solid var(--btn-border-color,#888);border-radius:.6rem;text-decoration:none"><small>الفصل التالي ←</small><br><strong>7. Getting Data In</strong></a><a href="/splunk-enterprise-admin/chapters-ar/05-user-management/" style="flex:1;text-align:left;padding:.8rem 1rem;border:1px solid var(--btn-border-color,#888);border-radius:.6rem;text-decoration:none"><small>→ الفصل السابق</small><br><strong>5. Splunk User Management</strong></a></div>

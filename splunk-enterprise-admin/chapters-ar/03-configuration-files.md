@@ -237,3 +237,7 @@ index = web_errors
 [⬅ 2. License Management](/splunk-enterprise-admin/chapters-ar/02-license-management/) · [⬆ الفهرس](/splunk-enterprise-admin/ar/) · [4. Splunk Indexes ➡](/splunk-enterprise-admin/chapters-ar/04-indexes/) · [🌐 English version](/splunk-enterprise-admin/chapters/03-configuration-files/)
 
 </div>
+
+<!-- chapter-nav -->
+<hr>
+<div style="display:flex;gap:1rem;flex-wrap:wrap;margin:1.5rem 0" dir="rtl"><a href="/splunk-enterprise-admin/chapters-ar/04-indexes/" style="flex:1;text-align:right;padding:.8rem 1rem;border:1px solid var(--btn-border-color,#888);border-radius:.6rem;text-decoration:none"><small>الفصل التالي ←</small><br><strong>4. Splunk Indexes</strong></a><a href="/splunk-enterprise-admin/chapters-ar/02-license-management/" style="flex:1;text-align:left;padding:.8rem 1rem;border:1px solid var(--btn-border-color,#888);border-radius:.6rem;text-decoration:none"><small>→ الفصل السابق</small><br><strong>2. License Management</strong></a></div>

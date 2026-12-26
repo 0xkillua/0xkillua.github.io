@@ -209,3 +209,7 @@ _TCP_ROUTING sends this input to a specific destination group instead of the def
 ---
 
 [⬅ 9. Getting Data In – Staging](/splunk-enterprise-admin/chapters/09-getting-data-in-staging/) · [⬆ Table of contents](/splunk-enterprise-admin/) · [11. Forwarder Management ➡](/splunk-enterprise-admin/chapters/11-forwarder-management/) · [🌐 النسخة العربية](/splunk-enterprise-admin/chapters-ar/10-configuring-forwarders/)
+
+<!-- chapter-nav -->
+<hr>
+<div style="display:flex;gap:1rem;flex-wrap:wrap;margin:1.5rem 0" dir="ltr"><a href="/splunk-enterprise-admin/chapters/09-getting-data-in-staging/" style="flex:1;text-align:left;padding:.8rem 1rem;border:1px solid var(--btn-border-color,#888);border-radius:.6rem;text-decoration:none"><small>← Previous chapter</small><br><strong>9. Getting Data In – Staging</strong></a><a href="/splunk-enterprise-admin/chapters/11-forwarder-management/" style="flex:1;text-align:right;padding:.8rem 1rem;border:1px solid var(--btn-border-color,#888);border-radius:.6rem;text-decoration:none"><small>Next chapter →</small><br><strong>11. Forwarder Management</strong></a></div>
